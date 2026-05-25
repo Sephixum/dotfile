@@ -1,0 +1,104 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 20,
+  "modules-left": [
+    "niri/workspaces",
+    "custom/sep",
+    "cffi/niri-windows"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "custom/sep",
+    "network",
+    "custom/sep",
+    "memory",
+    "custom/sep",
+    "cpu",
+    "custom/sep",
+    "battery",
+    "custom/sep",
+    "tray",
+    "custom/sep",
+    "clock#date",
+    "custom/sep",
+    "clock#time"
+  ],
+  "custom/sep": {
+    "format": "|",
+    "interval": "once",
+    "tooltip": false
+  },
+  "cffi/niri-windows": {
+    "module_path": "/usr/lib/waybar-niri-windows.so",
+    "options": {
+      "mode": "text", // Text mode is much more "Terminal" than graphical
+      "symbols": {
+        "unfocused": "[ ]",
+        "focused": "[X]",
+        "unfocused-floating": "< >",
+        "focused-floating": "<x>",
+        "empty": "-"
+      }
+    },
+    "actions": {
+      "on-scroll-up": "FocusColumnLeft",
+      "on-scroll-down": "FocusColumnRight"
+    }
+  },
+  "niri/workspaces": {
+    "all-outputs": false,
+    "format": "{value}"
+  },
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "BAT {capacity}%",
+    "format-charging": "CHR {capacity}%",
+    "on-click": "tui-run Jolt jolt",
+    "tooltip": true
+  },
+  "clock#time": {
+    "format": "[{:%H:%M}]"
+  },
+  "clock#date": {
+    "format": "{:%Y-%m-%d}"
+  },
+  "cpu": {
+    "format": "CPU {usage}%",
+    "on-click": "tui-run Btop btop",
+    "tooltip": true
+  },
+  "memory": {
+    "format": "RAM {used:0.1f}G",
+    "on-click": "tui-run Btop btop",
+    "tooltip": true
+  },
+  "network": {
+    "format-wifi": "WIFI {essid}",
+    "format-ethernet": "ETH {ifname}",
+    "format-disconnected": "DISCONNECTED",
+    "format-disabled": "WIFI OFF",
+    "on-click": "tui-run Impala impala",
+    "tooltip": false
+  },
+  "pulseaudio": {
+    "format": "VOL {volume}%",
+    "format-muted": "MUTE",
+    "on-click": "tui-run Pulsemixer pulsemixer",
+    "on-click-right": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "tooltip": false
+  },
+  "temperature": {
+    "format": "TMP {temperatureC}C",
+    "tooltip": false
+  },
+  "tray": {
+    "icon-size": 16,
+    "spacing": 6,
+    "show-passive-items": true
+  }
+}
+// vi:ft=jsonc

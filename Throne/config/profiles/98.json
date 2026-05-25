@@ -1,0 +1,119 @@
+{
+    "bean": {
+        "_v": 0,
+        "addr": "127.0.0.1",
+        "brutal_speed": 0,
+        "c_cfg": "",
+        "c_out": "",
+        "enable_brutal": false,
+        "flow": "",
+        "mux": 0,
+        "name": "",
+        "pass": "",
+        "port": 1080,
+        "stream": {
+            "alpn": "",
+            "cert": "",
+            "ed_len": 0,
+            "ed_name": "",
+            "h_type": "",
+            "headers": "",
+            "host": "",
+            "insecure": false,
+            "method": "",
+            "net": "tcp",
+            "pac_enc": "",
+            "path": "",
+            "pbk": "",
+            "sec": "",
+            "sid": "",
+            "sni": "",
+            "tls_frag": false,
+            "tls_frag_fall_delay": "",
+            "tls_record_frag": false,
+            "utls": ""
+        }
+    },
+    "country": "",
+    "dl": "",
+    "gid": 0,
+    "id": 98,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "flow": "",
+        "multiplex": {
+            "brutal": {
+                "down_mbps": 0,
+                "enabled": false,
+                "up_mbps": 0
+            },
+            "enabled": false,
+            "max_connections": 0,
+            "max_streams": 0,
+            "min_streams": 0,
+            "padding": false,
+            "protocol": "",
+            "unspecified": true
+        },
+        "name": "💫 1 | 212.44 MB/3.0 GB",
+        "packet_encoding": "xudp",
+        "server": "varzesh3.com",
+        "server_port": 2052,
+        "tls": {
+            "certificate_path": "",
+            "client_certificate_path": "",
+            "client_key_path": "",
+            "disable_sni": false,
+            "ech": {
+                "config_path": "",
+                "enabled": false
+            },
+            "enabled": false,
+            "fragment": false,
+            "fragment_fallback_delay": "",
+            "insecure": false,
+            "max_version": "",
+            "min_version": "",
+            "reality": {
+                "enabled": false,
+                "public_key": "",
+                "short_id": ""
+            },
+            "record_fragment": false,
+            "server_name": "",
+            "utls": {
+                "enabled": false,
+                "fingerprint": "",
+                "supported": true
+            }
+        },
+        "transport": {
+            "early_data_header_name": "",
+            "host": "2052m.novatechlab.ir",
+            "idle_timeout": "",
+            "max_early_data": 0,
+            "method": "",
+            "path": "/",
+            "ping_timeout": "",
+            "service_name": "",
+            "type": "ws",
+            "xhttp_extra": "",
+            "xhttp_mode": ""
+        },
+        "uuid": "ce99d8ff-8b36-4df4-9e60-148711a4c319"
+    },
+    "report": "",
+    "traffic": {
+        "dl": 14417760,
+        "ul": 1456839
+    },
+    "type": "vless",
+    "ul": "",
+    "yc": 0
+}

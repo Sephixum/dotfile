@@ -1,0 +1,30 @@
+{
+    "country": "",
+    "dl": "",
+    "gid": 0,
+    "id": 55,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "name": "ballz",
+        "password": "",
+        "server": "127.0.0.1",
+        "server_port": 1080,
+        "uot": false,
+        "username": "",
+        "version": 5
+    },
+    "report": "",
+    "traffic": {
+        "dl": 20855802,
+        "ul": 2074862
+    },
+    "type": "socks",
+    "ul": "",
+    "yc": 0
+}

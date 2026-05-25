@@ -1,0 +1,84 @@
+{
+    "country": "",
+    "dl": "",
+    "gid": 2,
+    "id": 56,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "flow": "",
+        "multiplex": {
+            "brutal": {
+                "down_mbps": 0,
+                "enabled": false,
+                "up_mbps": 0
+            },
+            "enabled": false,
+            "max_connections": 0,
+            "max_streams": 0,
+            "min_streams": 0,
+            "padding": false,
+            "protocol": "",
+            "unspecified": true
+        },
+        "name": "v2ray_dalghak",
+        "packet_encoding": "xudp",
+        "server": "127.0.0.1",
+        "server_port": 40443,
+        "tls": {
+            "certificate_path": "",
+            "client_certificate_path": "",
+            "client_key_path": "",
+            "disable_sni": false,
+            "ech": {
+                "config_path": "",
+                "enabled": false
+            },
+            "enabled": true,
+            "fragment": false,
+            "fragment_fallback_delay": "",
+            "insecure": true,
+            "max_version": "",
+            "min_version": "",
+            "reality": {
+                "enabled": false,
+                "public_key": "",
+                "short_id": ""
+            },
+            "record_fragment": false,
+            "server_name": "sni.111000.indevs.in",
+            "utls": {
+                "enabled": false,
+                "fingerprint": "",
+                "supported": true
+            }
+        },
+        "transport": {
+            "early_data_header_name": "",
+            "host": "sni.111000.indevs.in",
+            "idle_timeout": "",
+            "max_early_data": 0,
+            "method": "",
+            "path": "/?Telegramً @ProxyVPN11",
+            "ping_timeout": "",
+            "service_name": "",
+            "type": "ws",
+            "xhttp_extra": "",
+            "xhttp_mode": ""
+        },
+        "uuid": "6202b230-417c-4d8e-b624-0f71afa9c75d"
+    },
+    "report": "",
+    "traffic": {
+        "dl": 0,
+        "ul": 0
+    },
+    "type": "vless",
+    "ul": "",
+    "yc": -1
+}

@@ -1,0 +1,32 @@
+## Mako Minimalist Config Template
+max-visible=3
+layer=overlay
+anchor=top-right
+
+# Style
+font=JetBrainsMono Nerd Font 12
+width=300
+height=110
+margin=20
+padding=15
+border-size=2
+border-radius=8
+
+# Colors (Wallust generated)
+background-color=#010000dd
+text-color=#FFE6B4
+border-color=#ED761A
+progress-color=over #5E6855
+default-timeout=3000
+
+[urgency=critical]
+border-color=#A43D30
+default-timeout=7000
+
+[urgency=normal]
+border-color=#5E6855
+default-timeout=3000
+
+[urgency=low]
+border-color=#AD9361
+default-timeout=2000

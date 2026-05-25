@@ -1,0 +1,89 @@
+{
+    "country": "",
+    "dl": "",
+    "gid": 2,
+    "id": 94,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "flow": "",
+        "multiplex": {
+            "brutal": {
+                "down_mbps": 0,
+                "enabled": false,
+                "up_mbps": 0
+            },
+            "enabled": false,
+            "max_connections": 0,
+            "max_streams": 0,
+            "min_streams": 0,
+            "padding": false,
+            "protocol": "",
+            "unspecified": true
+        },
+        "name": "Amphetamine-@khosrow_v2ray",
+        "packet_encoding": "xudp",
+        "server": "127.0.0.1",
+        "server_port": 40443,
+        "tls": {
+            "alpn": [
+                "h3",
+                "h2",
+                "http/1.1"
+            ],
+            "certificate_path": "",
+            "client_certificate_path": "",
+            "client_key_path": "",
+            "disable_sni": false,
+            "ech": {
+                "config_path": "",
+                "enabled": false
+            },
+            "enabled": true,
+            "fragment": false,
+            "fragment_fallback_delay": "",
+            "insecure": false,
+            "max_version": "",
+            "min_version": "",
+            "reality": {
+                "enabled": false,
+                "public_key": "",
+                "short_id": ""
+            },
+            "record_fragment": false,
+            "server_name": "amphetamine.yhbj.store",
+            "utls": {
+                "enabled": true,
+                "fingerprint": "chrome",
+                "supported": true
+            }
+        },
+        "transport": {
+            "early_data_header_name": "",
+            "host": "amphetamine.yhbj.store",
+            "idle_timeout": "",
+            "max_early_data": 0,
+            "method": "",
+            "path": "/TiMbErSaW",
+            "ping_timeout": "",
+            "service_name": "",
+            "type": "xhttp",
+            "xhttp_extra": "{\"xPaddingBytes\":\"100-1000\",\"scMaxEachPostBytes\":\"1000000\"}",
+            "xhttp_mode": "auto"
+        },
+        "uuid": "14c44521-e28f-4561-a12c-337d8cc44d87"
+    },
+    "report": "",
+    "traffic": {
+        "dl": 0,
+        "ul": 0
+    },
+    "type": "vless",
+    "ul": "",
+    "yc": -1
+}

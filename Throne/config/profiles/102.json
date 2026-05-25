@@ -1,0 +1,45 @@
+{
+    "country": "",
+    "dl": "",
+    "gid": 0,
+    "id": 102,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "method": "aes-128-gcm",
+        "multiplex": {
+            "brutal": {
+                "down_mbps": 0,
+                "enabled": false,
+                "up_mbps": 0
+            },
+            "enabled": false,
+            "max_connections": 0,
+            "max_streams": 0,
+            "min_streams": 0,
+            "padding": false,
+            "protocol": "",
+            "unspecified": true
+        },
+        "name": "🌟 sh",
+        "password": "2bPmOe4EGkYMo0fUHY-2gA",
+        "plugin": "",
+        "plugin_opts": "",
+        "server": "m441.rehan-wbdad.ir",
+        "server_port": 441,
+        "uot": false
+    },
+    "report": "",
+    "traffic": {
+        "dl": 0,
+        "ul": 3786
+    },
+    "type": "shadowsocks",
+    "ul": "",
+    "yc": 0
+}

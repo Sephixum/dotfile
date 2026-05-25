@@ -1,0 +1,30 @@
+{
+    "archive": false,
+    "front_proxy_id": -1,
+    "id": 0,
+    "info": "",
+    "landing_proxy_id": -1,
+    "lastup": 0,
+    "manually_column_width": false,
+    "name": "Default",
+    "profiles": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+    ],
+    "skip_auto_update": false,
+    "url": ""
+}

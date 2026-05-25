@@ -1,0 +1,88 @@
+{
+    "country": "",
+    "dl": "N/A",
+    "gid": 1,
+    "id": 27,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "flow": "",
+        "multiplex": {
+            "brutal": {
+                "down_mbps": 0,
+                "enabled": false,
+                "up_mbps": 0
+            },
+            "enabled": false,
+            "max_connections": 0,
+            "max_streams": 0,
+            "min_streams": 0,
+            "padding": false,
+            "protocol": "",
+            "unspecified": true
+        },
+        "name": "🇳🇴 𝐍𝐨𝐫𝐰𝐚𝐲 - 𝐄𝐦𝐠",
+        "packet_encoding": "xudp",
+        "server": "cfclu2.zopli.ir",
+        "server_port": 443,
+        "tls": {
+            "alpn": [
+                "h2",
+                "http/1.1"
+            ],
+            "certificate_path": "",
+            "client_certificate_path": "",
+            "client_key_path": "",
+            "disable_sni": false,
+            "ech": {
+                "config_path": "",
+                "enabled": false
+            },
+            "enabled": true,
+            "fragment": false,
+            "fragment_fallback_delay": "",
+            "insecure": false,
+            "max_version": "",
+            "min_version": "",
+            "reality": {
+                "enabled": false,
+                "public_key": "",
+                "short_id": ""
+            },
+            "record_fragment": false,
+            "server_name": "cdn-no.lopzo.ir",
+            "utls": {
+                "enabled": true,
+                "fingerprint": "chrome",
+                "supported": true
+            }
+        },
+        "transport": {
+            "early_data_header_name": "",
+            "host": "",
+            "idle_timeout": "",
+            "max_early_data": 0,
+            "method": "",
+            "path": "/",
+            "ping_timeout": "",
+            "service_name": "",
+            "type": "ws",
+            "xhttp_extra": "",
+            "xhttp_mode": ""
+        },
+        "uuid": "06306829-7449-4420-a50c-b5c50fffc38b"
+    },
+    "report": "",
+    "traffic": {
+        "dl": 0,
+        "ul": 0
+    },
+    "type": "vless",
+    "ul": "N/A",
+    "yc": -1
+}

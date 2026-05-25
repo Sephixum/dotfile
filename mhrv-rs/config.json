@@ -1,0 +1,31 @@
+{
+  "mode": "apps_script",
+  "google_ip": "216.239.38.120",
+  "front_domain": "www.google.com",
+  "script_id": "AKfycbyXW_l61AcVPFr1Okn6m35j4uml97oCxfOYngoxf1OI5T1e46uN2xKWdMdsF_3XgfTe7Q",
+  "auth_key": "9090BallzG",
+  "listen_host": "127.0.0.1",
+  "listen_port": 8085,
+  "socks5_port": 8086,
+  "log_level": "info",
+  "verify_ssl": true,
+  "sni_hosts": [
+    "www.google.com",
+    "mail.google.com",
+    "drive.google.com",
+    "docs.google.com",
+    "calendar.google.com",
+    "accounts.google.com",
+    "scholar.google.com",
+    "maps.google.com",
+    "chat.google.com",
+    "translate.google.com",
+    "play.google.com",
+    "lens.google.com",
+    "chromewebstore.google.com"
+  ],
+  "max_ips_to_scan": 100,
+  "scan_batch_size": 500,
+  "google_ip_validation": true,
+  "tunnel_doh": true
+}

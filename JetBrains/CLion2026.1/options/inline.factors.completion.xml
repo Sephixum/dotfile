@@ -1,0 +1,41 @@
+<application>
+  <component name="AcceptanceRateFactors">
+    <option name="lastShowUpTime" value="1779531611736" />
+    <showUpCounts>
+      <entry key="1" value="1.0" />
+      <entry key="24" value="1.0358215603378493" />
+      <entry key="168" value="3.039391620900757" />
+    </showUpCounts>
+  </component>
+  <component name="CompletionFinishedType">
+    <dailyDataMap>
+      <entry key="2026-05-16">
+        <DailyData>
+          <option name="explicitCancel" value="1" />
+          <option name="invalidated" value="3" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-23">
+        <DailyData>
+          <option name="invalidated" value="1" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+  <component name="TimeBetweenTyping">
+    <dailyDataMap>
+      <entry key="2026-05-16">
+        <DailyData>
+          <option name="count" value="186" />
+          <option name="totalTime" value="91041" />
+        </DailyData>
+      </entry>
+      <entry key="2026-05-23">
+        <DailyData>
+          <option name="count" value="157" />
+          <option name="totalTime" value="90692" />
+        </DailyData>
+      </entry>
+    </dailyDataMap>
+  </component>
+</application>

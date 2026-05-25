@@ -1,0 +1,232 @@
+00:03:30.708: Platform: Wayland
+00:03:30.708: CPU Name: AMD Ryzen 5 5500U with Radeon Graphics
+00:03:30.708: CPU Speed: 4043.343MHz
+00:03:30.708: Physical Cores: 6, Logical Cores: 12
+00:03:30.708: Physical Memory: 11271MB Total, 9989MB Free
+00:03:30.708: Kernel Version: Linux 6.18.9-arch1-2
+00:03:30.708: Distribution: "Arch Linux" Unknown
+00:03:30.708: Desktop Environment: niri (niri)
+00:03:30.708: Session Type: wayland
+00:03:30.711: Current Date/Time: 2026-02-23, 12:03:30 AM
+00:03:30.711: Browser Hardware Acceleration: true
+00:03:30.711: Qt Version: 6.10.2 (runtime), 6.10.1 (compiled)
+00:03:30.711: Portable mode: false
+00:03:30.797: OBS 32.0.4 (linux)
+00:03:30.797: ---------------------------------
+00:03:30.802: ---------------------------------
+00:03:30.802: audio settings reset:
+00:03:30.802: 	samples per sec: 48000
+00:03:30.802: 	speakers:        2
+00:03:30.802: 	max buffering:   960 milliseconds
+00:03:30.802: 	buffering type:  dynamically increasing
+00:03:30.805: ---------------------------------
+00:03:30.805: Initializing OpenGL...
+00:03:30.805: Using EGL/Wayland
+00:03:30.849: Initialized EGL 1.5
+00:03:30.867: Loading up OpenGL on adapter AMD AMD Radeon Graphics (radeonsi, renoir, ACO, DRM 3.64, 6.18.9-arch1-2)
+00:03:30.867: OpenGL loaded successfully, version 4.6 (Core Profile) Mesa 25.3.5-arch1.1, shading language 4.60
+00:03:30.902: ---------------------------------
+00:03:30.902: video settings reset:
+00:03:30.902: 	base resolution:   1920x1080
+00:03:30.902: 	output resolution: 1280x720
+00:03:30.902: 	downscale filter:  Bicubic
+00:03:30.902: 	fps:               30/1
+00:03:30.902: 	format:            NV12
+00:03:30.902: 	YUV mode:          Rec. 709/Partial
+00:03:30.903: NV12 texture support enabled
+00:03:30.903: P010 texture support not available
+00:03:30.909: Audio monitoring device:
+00:03:30.909: 	name: Default
+00:03:30.909: 	id: default
+00:03:30.912: ---------------------------------
+00:03:30.915: Failed to load 'en-US' text for module: 'decklink-captions.so'
+00:03:30.918: Failed to load 'en-US' text for module: 'decklink-output-ui.so'
+00:03:30.920: A DeckLink iterator could not be created.  The DeckLink drivers may not be installed
+00:03:30.920: Failed to initialize module 'decklink.so'
+00:03:31.070: [pipewire] Available capture sources:
+00:03:31.070: [pipewire]     - Monitor source
+00:03:31.133: VAAPI: API version 1.22
+00:03:31.135: FFmpeg VAAPI H264 encoding supported
+00:03:31.139: FFmpeg VAAPI AV1 encoding not supported
+00:03:31.143: FFmpeg VAAPI HEVC encoding supported
+00:03:31.152: os_dlopen(libnvidia-encode.so.1->libnvidia-encode.so.1): libnvidia-encode.so.1: cannot open shared object file: No such file or directory
+00:03:31.152: 
+00:03:31.152: NVENC not supported
+00:03:31.152: Failed to initialize module 'obs-nvenc.so'
+00:03:31.200: [obs-websocket] [obs_module_load] you can haz websockets (Version: 5.6.3 | RPC Version: 1)
+00:03:31.200: [obs-websocket] [obs_module_load] Qt version (compile-time): 6.10.1 | Qt version (run-time): 6.10.2
+00:03:31.200: [obs-websocket] [obs_module_load] Linked ASIO Version: 103600
+00:03:31.225: [obs-websocket] [obs_module_load] Module loaded.
+00:03:31.233: ---------------------------------
+00:03:31.234:   Loaded Modules:
+00:03:31.234:     text-freetype2.so
+00:03:31.234:     rtmp-services.so
+00:03:31.234:     obs-x264.so
+00:03:31.234:     obs-websocket.so
+00:03:31.234:     obs-webrtc.so
+00:03:31.234:     obs-vst.so
+00:03:31.234:     obs-transitions.so
+00:03:31.234:     obs-qsv11.so
+00:03:31.234:     obs-outputs.so
+00:03:31.234:     obs-libfdk.so
+00:03:31.234:     obs-filters.so
+00:03:31.234:     obs-ffmpeg.so
+00:03:31.234:     linux-v4l2.so
+00:03:31.234:     linux-pulseaudio.so
+00:03:31.234:     linux-pipewire.so
+00:03:31.234:     linux-jack.so
+00:03:31.234:     linux-capture.so
+00:03:31.234:     linux-alsa.so
+00:03:31.234:     image-source.so
+00:03:31.234:     frontend-tools.so
+00:03:31.234:     decklink-output-ui.so
+00:03:31.234:     decklink-captions.so
+00:03:31.234: ---------------------------------
+00:03:31.237: ---------------------------------
+00:03:31.237: Available Encoders:
+00:03:31.237:   Video Encoders:
+00:03:31.237: 	- ffmpeg_svt_av1 (SVT-AV1)
+00:03:31.237: 	- ffmpeg_aom_av1 (AOM AV1)
+00:03:31.237: 	- ffmpeg_vaapi_tex (FFmpeg VAAPI H.264)
+00:03:31.237: 	- hevc_ffmpeg_vaapi_tex (FFmpeg VAAPI HEVC)
+00:03:31.237: 	- obs_x264 (x264)
+00:03:31.237:   Audio Encoders:
+00:03:31.237: 	- ffmpeg_aac (FFmpeg AAC)
+00:03:31.237: 	- ffmpeg_opus (FFmpeg Opus)
+00:03:31.237: 	- ffmpeg_pcm_s16le (FFmpeg PCM (16-bit))
+00:03:31.238: 	- ffmpeg_pcm_s24le (FFmpeg PCM (24-bit))
+00:03:31.238: 	- ffmpeg_pcm_f32le (FFmpeg PCM (32-bit float))
+00:03:31.238: 	- ffmpeg_alac (FFmpeg ALAC (24-bit))
+00:03:31.238: 	- ffmpeg_flac (FFmpeg FLAC (16-bit))
+00:03:31.238: 	- libfdk_aac (libfdk AAC)
+00:03:31.238: ==== Startup complete ===============================================
+00:03:31.295: Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: Connection already associated with an application ID")
+00:03:31.295: All scene data cleared
+00:03:31.295: ------------------------------------------------
+00:03:31.303: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+00:03:31.303: Deduplication logic is being applied to all monitored sources.
+00:03:31.303: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.10) 15.0.0'
+00:03:31.304: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+00:03:31.304: pulse-input: Started recording from 'alsa_output.pci-0000_03_00.6.HiFi__Speaker__sink.monitor' (default)
+00:03:31.304: [Loaded global audio device]: 'Desktop Audio'
+00:03:31.304: pulse-input: Server name: 'PulseAudio (on PipeWire 1.4.10) 15.0.0'
+00:03:31.305: pulse-input: Audio format: s32le, 48000 Hz, 2 channels
+00:03:31.305: pulse-input: Started recording from 'alsa_input.pci-0000_03_00.6.HiFi__Mic1__source' (default)
+00:03:31.305: [Loaded global audio device]: 'Mic/Aux'
+00:03:31.305: v4l2-input: Start capture from /dev/video0
+00:03:31.317: Device for 'Audio Output Capture' source Desktop Audio is also used for audio monitoring.
+00:03:31.317: Deduplication logic is being applied to all monitored sources.
+00:03:31.400: v4l2-input: Input: 0
+00:03:31.404: v4l2-input: Resolution: 640x360
+00:03:31.404: v4l2-input: Pixelformat: YUYV
+00:03:31.404: v4l2-input: Linesize: 1280 Bytes
+00:03:31.404: v4l2-input: Framerate: 30.00 fps
+00:03:31.405: v4l2-input: /dev/video0: select timeout set to 166666 (5x frame periods)
+00:03:31.405: PipeWire initialized
+00:03:31.406: Switched to scene 'Scene'
+00:03:31.406: ------------------------------------------------
+00:03:31.406: Loaded scenes:
+00:03:31.406: - scene 'Scene':
+00:03:31.406:     - source: 'Screen Capture (PipeWire)' (pipewire-screen-capture-source)
+00:03:31.406:     - source: 'Video Capture Device (V4L2) 2' (v4l2_input)
+00:03:31.406: ------------------------------------------------
+00:03:31.445: [pipewire] Screencast session created
+00:03:31.473: [pipewire] Asking for monitor and window
+00:03:31.483: [pipewire] source selected, setting up screencast
+00:03:31.489: [pipewire] Server version: 1.4.10
+00:03:31.489: [pipewire] Library version: 1.4.10
+00:03:31.489: [pipewire] Header version: 1.4.9
+00:03:31.519: [pipewire] Created stream 0x562a9335a200
+00:03:31.519: [pipewire] Stream 0x562a9335a200 state: "connecting" (error: none)
+00:03:31.519: [pipewire] Playing stream 0x562a9335a200
+00:03:31.520: [pipewire] Stream 0x562a9335a200 state: "paused" (error: none)
+00:03:31.524: [pipewire] Negotiated format:
+00:03:31.524: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+00:03:31.524: [pipewire]     Modifier: 0x0
+00:03:31.524: [pipewire]     Size: 1920x1080
+00:03:31.524: [pipewire]     Framerate: 0/1
+00:03:31.527: [pipewire] Negotiated format:
+00:03:31.527: [pipewire]     Format: 8 (Spa:Enum:VideoFormat:BGRx)
+00:03:31.527: [pipewire]     Modifier: 0x20000044051ba01
+00:03:31.527: [pipewire]     Size: 1920x1080
+00:03:31.527: [pipewire]     Framerate: 0/1
+00:03:31.529: [pipewire] Stream 0x562a9335a200 state: "streaming" (error: none)
+00:03:31.933: adding 42 milliseconds of audio buffering, total audio buffering is now 42 milliseconds (source: Desktop Audio)
+00:03:31.933: 
+00:03:45.655: ==== Shutting down ==================================================
+00:03:45.659: pulse-input: Stopped recording from 'alsa_output.pci-0000_03_00.6.HiFi__Speaker__sink.monitor'
+00:03:45.659: pulse-input: Got 571 packets with 685200 frames
+00:03:45.659: Deduplication logic stopped.
+00:03:45.660: pulse-input: Stopped recording from 'alsa_input.pci-0000_03_00.6.HiFi__Mic1__source'
+00:03:45.660: pulse-input: Got 570 packets with 684000 frames
+00:03:45.660: [pipewire] Stream 0x562a9335a200 state: "paused" (error: none)
+00:03:45.661: [pipewire] Stream 0x562a9335a200 state: "unconnected" (error: none)
+00:03:45.687: v4l2-input: /dev/video0: Stopped capture after 425 frames
+00:03:45.720: All scene data cleared
+00:03:45.720: ------------------------------------------------
+00:03:45.780: [obs-websocket] [obs_module_unload] Shutting down...
+00:03:45.781: Tried to call obs_frontend_remove_event_callback with no callbacks!
+00:03:45.781: [obs-websocket] [obs_module_unload] Finished shutting down.
+00:03:45.790: [Scripting] Total detached callbacks: 0
+00:03:45.790: Freeing OBS context data
+00:03:45.801: == Profiler Results =============================
+00:03:45.801: run_program_init: 788.326 ms
+00:03:45.801:  ┣OBSApp::AppInit: 32.775 ms
+00:03:45.801:  ┃ ┗OBSApp::InitLocale: 5.742 ms
+00:03:45.801:  ┗OBSApp::OBSInit: 721.354 ms
+00:03:45.801:    ┣obs_startup: 3.402 ms
+00:03:45.801:    ┗OBSBasic::OBSInit: 630.227 ms
+00:03:45.801:      ┣OBSBasic::InitBasicConfig: 3.568 ms
+00:03:45.801:      ┣OBSBasic::ResetAudio: 0.685 ms
+00:03:45.801:      ┣OBSBasic::ResetVideo: 106.572 ms
+00:03:45.801:      ┃ ┗obs_init_graphics: 99.92 ms
+00:03:45.801:      ┃   ┗shader compilation: 33.719 ms
+00:03:45.801:      ┣OBSBasic::InitOBSCallbacks: 0.006 ms
+00:03:45.801:      ┣OBSBasic::InitHotkeys: 0.041 ms
+00:03:45.801:      ┣obs_load_all_modules2: 321.438 ms
+00:03:45.801:      ┃ ┣obs_init_module(decklink-captions.so): 0 ms
+00:03:45.801:      ┃ ┣obs_init_module(decklink-output-ui.so): 0 ms
+00:03:45.801:      ┃ ┣obs_init_module(decklink.so): 0.105 ms
+00:03:45.802:      ┃ ┣obs_init_module(frontend-tools.so): 111.105 ms
+00:03:45.802:      ┃ ┣obs_init_module(image-source.so): 0.007 ms
+00:03:45.802:      ┃ ┣obs_init_module(linux-alsa.so): 0.001 ms
+00:03:45.802:      ┃ ┣obs_init_module(linux-capture.so): 0 ms
+00:03:45.802:      ┃ ┣obs_init_module(linux-jack.so): 0.001 ms
+00:03:45.802:      ┃ ┣obs_init_module(linux-pipewire.so): 16.872 ms
+00:03:45.802:      ┃ ┣obs_init_module(linux-pulseaudio.so): 0.001 ms
+00:03:45.802:      ┃ ┣obs_init_module(linux-v4l2.so): 8.306 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-ffmpeg.so): 21.891 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-filters.so): 0.038 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-libfdk.so): 0.001 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-nvenc.so): 0.107 ms
+00:03:45.802:      ┃ ┃ ┗nvenc_check: 0.096 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-outputs.so): 0.003 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-qsv11.so): 9.767 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-transitions.so): 0.006 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-vst.so): 0.001 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-webrtc.so): 0.003 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-websocket.so): 25.024 ms
+00:03:45.802:      ┃ ┣obs_init_module(obs-x264.so): 0.001 ms
+00:03:45.802:      ┃ ┣obs_init_module(rtmp-services.so): 1.429 ms
+00:03:45.802:      ┃ ┗obs_init_module(text-freetype2.so): 0.018 ms
+00:03:45.802:      ┣OBSBasic::InitService: 2.355 ms
+00:03:45.802:      ┣OBSBasic::ResetOutputs: 0.122 ms
+00:03:45.802:      ┣OBSBasic::CreateHotkeys: 0.025 ms
+00:03:45.802:      ┣OBSBasic::InitPrimitives: 0.087 ms
+00:03:45.802:      ┗OBSBasic::Load: 167.022 ms
+00:03:45.802: obs_hotkey_thread(25 ms): min=0 ms, median=0 ms, max=0.482 ms, 99th percentile=0.001 ms, 100% below 25 ms
+00:03:45.802: audio_thread(Audio): min=0.011 ms, median=0.067 ms, max=0.185 ms, 99th percentile=0.107 ms
+00:03:45.802: obs_graphics_thread(33.3333 ms): min=0.192 ms, median=1.039 ms, max=42.845 ms, 99th percentile=1.562 ms, 99.7758% below 33.333 ms
+00:03:45.802:  ┣tick_sources: min=0 ms, median=0.013 ms, max=8.583 ms, 99th percentile=0.019 ms
+00:03:45.802:  ┣output_frame: min=0.163 ms, median=0.657 ms, max=4.138 ms, 99th percentile=0.852 ms
+00:03:45.802:  ┃ ┗gs_context(video->graphics): min=0.163 ms, median=0.657 ms, max=4.137 ms, 99th percentile=0.852 ms
+00:03:45.802:  ┃   ┣render_video: min=0.019 ms, median=0.334 ms, max=2.622 ms, 99th percentile=0.5 ms
+00:03:45.802:  ┃   ┃ ┗render_main_texture: min=0.015 ms, median=0.327 ms, max=2.617 ms, 99th percentile=0.493 ms
+00:03:45.802:  ┃   ┗gs_flush: min=0.002 ms, median=0.3 ms, max=1.495 ms, 99th percentile=0.464 ms
+00:03:45.802:  ┗render_displays: min=0.005 ms, median=0.326 ms, max=42.516 ms, 99th percentile=0.589 ms
+00:03:45.802: =================================================
+00:03:45.802: == Profiler Time Between Calls ==================
+00:03:45.802: obs_hotkey_thread(25 ms): min=25.048 ms, median=25.109 ms, max=25.775 ms, 99.3311% within ±2% of 25 ms (0% lower, 0.668896% higher)
+00:03:45.802: obs_graphics_thread(33.3333 ms): min=23.832 ms, median=33.332 ms, max=42.849 ms, 99.5506% within ±2% of 33.333 ms (0.224719% lower, 0.224719% higher)
+00:03:45.802: =================================================
+00:03:45.804: Number of memory leaks: 0

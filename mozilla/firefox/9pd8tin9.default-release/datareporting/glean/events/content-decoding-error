@@ -1,0 +1,7 @@
+{"timestamp":89008,"category":"network","name":"content_decoding_error_report","extra":{"glean_timestamp":"1779722893316","top_level_site":"unknown","error_type":"brotli"}}
+{"timestamp":95015,"category":"network","name":"content_decoding_error_report","extra":{"error_type":"brotli","top_level_site":"unknown","glean_timestamp":"1779722941568"}}
+{"timestamp":272785,"category":"network","name":"content_decoding_error_report","extra":{"error_type":"brotli","top_level_site":"unknown","glean_timestamp":"1779723077091"}}
+{"timestamp":455519,"category":"network","name":"content_decoding_error_report","extra":{"glean_timestamp":"1779723259825","top_level_site":"unknown","error_type":"brotli"}}
+{"timestamp":557238,"category":"network","name":"content_decoding_error_report","extra":{"glean_timestamp":"1779723361545","error_type":"gzip","top_level_site":"unknown"}}
+{"timestamp":568759,"category":"network","name":"content_decoding_error_report","extra":{"error_type":"gzip","glean_timestamp":"1779723373065","top_level_site":"unknown"}}
+{"timestamp":638283,"category":"network","name":"content_decoding_error_report","extra":{"error_type":"brotli","top_level_site":"unknown","glean_timestamp":"1779723442590"}}

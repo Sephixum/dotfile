@@ -1,0 +1,58 @@
+<application>
+  <component name="RecentProjectsManager">
+    <option name="additionalInfo">
+      <map>
+        <entry key="$USER_HOME$/Documents/cpp/vulkan-tutorial">
+          <value>
+            <RecentProjectMetaInfo frameTitle="vulkan-tutorial – rewrite.cpp" projectWorkspaceId="3DniXCvdIq28rfrXRKyCzBExXWd">
+              <option name="activationTimestamp" value="1778943758916" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="CL-261.23567.135" />
+              <option name="buildTimestamp" value="1776885900000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="2" />
+              </option>
+              <frame x="260" y="40" width="1920" height="1080" />
+              <option name="productionCode" value="CL" />
+              <option name="projectOpenTimestamp" value="1778924271493" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/CLionProjects/untitled1">
+          <value>
+            <RecentProjectMetaInfo frameTitle="untitled1 – main.cpp" projectWorkspaceId="3DoM2EgJ5HAxUsE9pFvEmqupP48">
+              <option name="activationTimestamp" value="1778945824208" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="CL-261.23567.135" />
+              <option name="buildTimestamp" value="1776885900000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="3" />
+              </option>
+              <frame x="260" y="40" width="1245" height="1020" />
+              <option name="productionCode" value="CL" />
+              <option name="projectOpenTimestamp" value="1778943759264" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+        <entry key="$USER_HOME$/CLionProjects/untitled">
+          <value>
+            <RecentProjectMetaInfo frameTitle="untitled – main.cpp" opened="true" projectWorkspaceId="3E7ZQG97KzxvKsysLh3hRmZTfbp">
+              <option name="activationTimestamp" value="1779531767814" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="CL-261.23567.135" />
+              <option name="buildTimestamp" value="1776885900000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="1" />
+              </option>
+              <frame x="260" y="40" width="1245" height="1020" extendedState="6" />
+              <option name="productionCode" value="CL" />
+              <option name="projectOpenTimestamp" value="1779531552846" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="lastOpenedProject" value="$USER_HOME$/CLionProjects/untitled" />
+    <option name="lastProjectLocation" value="$USER_HOME$/CLionProjects" />
+  </component>
+</application>

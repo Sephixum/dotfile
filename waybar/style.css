@@ -1,0 +1,92 @@
+/* Terminal-like Waybar – dynamic with Wallust colors */
+
+@import "colors.css";   /* adjust path if needed: e.g. "../../.cache/wallust/colors-waybar.css" */
+
+* {
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+window#waybar {
+    background: @background;
+    color: @color2;          /* most common accent / green-ish in palettes */
+    transition: none;
+}
+
+/* Separator pipes – muted */
+#custom-sep {
+    color: @color8;
+    padding: 0 6px;
+    font-weight: bold;
+    min-width: 4px;
+}
+
+#custom-sep:hover {
+    background: none;
+}
+
+/* Workspaces */
+#workspaces button {
+    padding: 0 8px;
+    color: @color8;
+    background: transparent;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+    color: @color2;
+    background: alpha(@color2, 0.15);   /* subtle highlight with transparency */
+}
+
+/* niri-windows module */
+.cffi-niri-windows {
+    padding: 0 6px;
+    color: @color10;           /* usually brighter green/cyan variant */
+    font-weight: normal;
+}
+
+/* .cffi-niri-windows .focused       { color: @color2; font-weight: bold; } */
+/* .cffi-niri-windows .focused-floating { color: @color6; } */
+/* .cffi-niri-windows .unfocused      { color: @color8; } */
+/* .cffi-niri-windows .unfocused-floating { color: @color8; } */
+
+/* Right-side modules padding */
+#pulseaudio,
+#network,
+#memory,
+#cpu,
+#battery,
+#tray,
+#clock {
+    padding: 0 7px 0 5px;
+}
+
+#pulseaudio.muted { color: @color8; }
+
+/* Battery states */
+#battery.warning  { color: @color3; }                    /* yellow/orange */
+#battery.critical { color: @color1; background: alpha(@color1, 0.25); }  /* red with light bg tint */
+
+/* Clock */
+.clock#time  { color: @color2; font-weight: 600; }       /* stronger accent, no mix */
+.clock#date  { color: @color8; }
+
+/* Network */
+#network.disconnected { color: @color1; }
+#network.disabled { color: @color1; }
+
+/* Tray */
+#tray > .passive { padding: 0 3px; }
+#tray > .active  { color: @color3; }
+
+/* Very subtle hover */
+*:hover {
+    background: alpha(@color2, 0.12);
+    transition: background 0.15s;
+}

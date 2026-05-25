@@ -1,0 +1,84 @@
+{
+    "country": "",
+    "dl": "N/A",
+    "gid": 1,
+    "id": 35,
+    "outbound": {
+        "dial_fields": {
+            "connect_timeout": "",
+            "reuse_addr": false,
+            "tcp_fast_open": false,
+            "tcp_multi_path": false,
+            "udp_fragment": false
+        },
+        "flow": "",
+        "multiplex": {
+            "brutal": {
+                "down_mbps": 0,
+                "enabled": false,
+                "up_mbps": 0
+            },
+            "enabled": false,
+            "max_connections": 0,
+            "max_streams": 0,
+            "min_streams": 0,
+            "padding": false,
+            "protocol": "",
+            "unspecified": true
+        },
+        "name": "🇫🇮 𝐅𝐢𝐧𝐥𝐚𝐧𝐝",
+        "packet_encoding": "xudp",
+        "server": "zone.fi.velaro.ir",
+        "server_port": 28643,
+        "tls": {
+            "certificate_path": "",
+            "client_certificate_path": "",
+            "client_key_path": "",
+            "disable_sni": false,
+            "ech": {
+                "config_path": "",
+                "enabled": false
+            },
+            "enabled": false,
+            "fragment": false,
+            "fragment_fallback_delay": "",
+            "insecure": false,
+            "max_version": "",
+            "min_version": "",
+            "reality": {
+                "enabled": false,
+                "public_key": "",
+                "short_id": ""
+            },
+            "record_fragment": false,
+            "server_name": "",
+            "utls": {
+                "enabled": false,
+                "fingerprint": "",
+                "supported": true
+            }
+        },
+        "transport": {
+            "early_data_header_name": "",
+            "host": "telewebion.com",
+            "idle_timeout": "",
+            "max_early_data": 0,
+            "method": "GET",
+            "path": "/",
+            "ping_timeout": "",
+            "service_name": "",
+            "type": "http",
+            "xhttp_extra": "",
+            "xhttp_mode": ""
+        },
+        "uuid": "06306829-7449-4420-a50c-b5c50fffc38b"
+    },
+    "report": "",
+    "traffic": {
+        "dl": 0,
+        "ul": 0
+    },
+    "type": "vless",
+    "ul": "N/A",
+    "yc": -1
+}

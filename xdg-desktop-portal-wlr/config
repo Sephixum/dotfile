@@ -1,0 +1,4 @@
+[screencast]
+chooser_type=simple
+chooser_cmd=niri msg -j outputs | jq -r 'keys[]' | fuzzel --dmenu --placeholder "Pick Screen..." --lines 4
+

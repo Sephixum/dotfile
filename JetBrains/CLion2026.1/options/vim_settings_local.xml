@@ -1,0 +1,147 @@
+<application>
+  <component name="ModeWidgetSettings" migrated="true" />
+  <component name="VimHistorySettings">
+    <history>
+      <history-cmd>
+        <entry encoding="base64">d3E=</entry>
+        <entry encoding="base64">dw==</entry>
+      </history-cmd>
+    </history>
+  </component>
+  <component name="VimJumpsSettings">
+    <project id="qaag1r0lkobe1askeaqd">
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/cpp/vulkan-tutorial/main.cpp" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/cpp/vulkan-tutorial/rewrite.cpp" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/Documents/cpp/vulkan-tutorial/build.sh" protocol="file" />
+      <jump line="100" column="37" filename="$USER_HOME$/Documents/cpp/vulkan-tutorial/rewrite.cpp" protocol="file" />
+    </project>
+    <project id="0iffinalq931k4mrr60s">
+      <jump line="0" column="0" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="2" column="22" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="4" column="23" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/CLionProjects/untitled1/CMakeLists.txt" protocol="file" />
+      <jump line="3" column="17" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="13" column="0" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+    </project>
+    <project id="n3th6vq3j2a4k86ointe">
+      <jump line="5" column="0" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+      <jump line="21" column="0" filename="$USER_HOME$/CLionProjects/untitled1/main.cpp" protocol="file" />
+    </project>
+    <project id="7ihd244eii7mlli4plgr">
+      <jump line="0" column="0" filename="$USER_HOME$/CLionProjects/untitled/CMakeLists.txt" protocol="file" />
+      <jump line="3" column="9" filename="$USER_HOME$/CLionProjects/untitled/main.cpp" protocol="file" />
+      <jump line="4" column="0" filename="$USER_HOME$/CLionProjects/untitled/main.cpp" protocol="file" />
+      <jump line="80" column="0" filename="$USER_HOME$/CLionProjects/untitled/main.cpp" protocol="file" />
+      <jump line="61" column="0" filename="$USER_HOME$/CLionProjects/untitled/main.cpp" protocol="file" />
+      <jump line="46" column="33" filename="$USER_HOME$/CLionProjects/untitled/main.cpp" protocol="file" />
+      <jump line="0" column="0" filename="$USER_HOME$/CLionProjects/untitled/main.cpp" protocol="file" />
+      <jump line="10" column="30" filename="$USER_HOME$/CLionProjects/untitled/CMakeLists.txt" protocol="file" />
+    </project>
+  </component>
+  <component name="VimMarksSettings">
+    <globalmarks />
+    <localmarks>
+      <file name="$USER_HOME$/Documents/cpp/vulkan-tutorial/build.sh" timestamp="1778924428153">
+        <mark key="&quot;" line="0" column="0" />
+        <mark key="'" line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/cpp/vulkan-tutorial/main.cpp" timestamp="1778943758961">
+        <mark key="&quot;" line="0" column="0" />
+        <mark key="'" line="0" column="0" />
+        <mark key="[" line="0" column="0" />
+        <mark key="]" line="0" column="0" />
+        <mark key="." line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/CLionProjects/untitled1/main.cpp" timestamp="1778945714776">
+        <mark key="'" line="18" column="0" />
+        <mark key="[" line="2" column="0" />
+        <mark key="]" line="2" column="0" />
+        <mark key="^" line="2" column="0" />
+        <mark key="." line="2" column="0" />
+      </file>
+      <file name="$USER_HOME$/CLionProjects/untitled/main.cpp" timestamp="1779531733799">
+        <mark key="'" line="0" column="0" />
+        <mark key="[" line="0" column="0" />
+        <mark key="]" line="0" column="0" />
+        <mark key="." line="0" column="0" />
+      </file>
+      <file name="$USER_HOME$/Documents/cpp/vulkan-tutorial/rewrite.cpp" timestamp="1778943758999">
+        <mark key="&quot;" line="89" column="80" />
+        <mark key="'" line="100" column="37" />
+        <mark key="[" line="161" column="34" />
+        <mark key="]" line="161" column="38" />
+        <mark key="^" line="161" column="38" />
+        <mark key="." line="161" column="37" />
+      </file>
+      <file name="$USER_HOME$/CLionProjects/untitled/CMakeLists.txt" timestamp="1779531738801">
+        <mark key="&quot;" line="10" column="30" />
+        <mark key="'" line="10" column="30" />
+        <mark key="[" line="10" column="23" />
+        <mark key="]" line="10" column="30" />
+        <mark key="^" line="25" column="0" />
+        <mark key="." line="10" column="23" />
+      </file>
+      <file name="$USER_HOME$/CLionProjects/untitled1/CMakeLists.txt" timestamp="1778944188045">
+        <mark key="&quot;" line="8" column="31" />
+        <mark key="'" line="0" column="0" />
+        <mark key="[" line="7" column="23" />
+        <mark key="]" line="7" column="31" />
+        <mark key="." line="7" column="23" />
+        <mark key="^" line="7" column="40" />
+      </file>
+    </localmarks>
+  </component>
+  <component name="VimRegisterSettings">
+    <registers>
+      <register name="&quot;" type="LINE_WISE">
+        <text encoding="base64">I3ByYWdtYSBvbmNlCg==</text>
+      </register>
+      <register name="-" type="CHARACTER_WISE">
+        <text encoding="base64">dWZwc2xpYg==</text>
+      </register>
+      <register name="." type="CHARACTER_WISE">
+        <text encoding="base64">dGFyZ2V0X2NvbXBpbGVfb3B0aW9ucyh1ZnBzbGliIFBVQkxJQwogIC1mcmVmbGVjdGlvbgopCgp0YXJnZXRfY29tcGlsZV9vcHRpb25zKHVmcHNsaWIgUFJJVkFURQogIC1XYWxsCiAgLVdleHRyYQogIC1wZWRhbnRpYwogIC1XZXJyb3IKICAtV2NvbnZlcnNpb24tbnVsbAogIC1XbWlzc2luZy1kZWNsYXJhdGlvbnMKICAtV292ZXJsZW5ndGgtc3RyaW5ncwogIC1XcG9pbnRlci1hcml0aAogIC1XdW51c2VkLWxvY2FsLXR5cGVkZWZzCiAgLVd1bnVzZWQtcmVzdWx0CiAgLVd2YXJhcmdzCiAgLVd2bGEKICAtV3dyaXRlLXN0cmluZ3MKKQo=</text>
+      </register>
+      <register name="0" type="CHARACTER_WISE">
+        <text encoding="base64">dW50aXRsZWQ=</text>
+      </register>
+      <register name="1" type="LINE_WISE">
+        <text encoding="base64">I3ByYWdtYSBvbmNlCg==</text>
+      </register>
+      <register name="2" type="LINE_WISE">
+        <text encoding="base64">I2luY2x1ZGUgPGlvc3RyZWFtPgojaW5jbHVkZSA8bWV0YT4KCmludCBtYWluKCkKewogICAgdGVtcGxhdGUgZm9yICgpIHsKCiAgICB9Cn0K</text>
+      </register>
+      <register name="3" type="LINE_WISE">
+        <text encoding="base64">ICAgIGF1dG8gYSA9IF5eaW50Owo=</text>
+      </register>
+      <register name="4" type="LINE_WISE">
+        <text encoding="base64">Cg==</text>
+      </register>
+      <register name="5" type="LINE_WISE">
+        <text encoding="base64">Ly8gVElQIFRvIDxiPlJ1bjwvYj4gY29kZSwgcHJlc3MgPHNob3J0Y3V0IGFjdGlvbklkPSJSdW4iLz4gb3IgY2xpY2sgdGhlIDxpY29uIHNyYz0iQWxsSWNvbnMuQWN0aW9ucy5FeGVjdXRlIi8+IGljb24gaW4gdGhlIGd1dHRlci4K</text>
+      </register>
+      <register name="6" type="CHARACTER_WISE">
+        <text encoding="base64">ICAgIC8vIFRJUCBQcmVzcyA8c2hvcnRjdXQgYWN0aW9uSWQ9IlJlbmFtZUVsZW1lbnQiLz4gd2hlbiB5b3VyIGNhcmV0IGlzIGF0IHRoZSA8Yj5sYW5nPC9iPiB2YXJpYWJsZSBuYW1lIHRvIHNlZSBob3cgQ0xpb24gY2FuIGhlbHAgeW91IHJlbmFtZSBpdC4KCiAgICBjb25zdCBhdXRvIGxhbmcgPSAiQysrIjsKICAgIHN0ZDo6Y291dCA8PCAiSGVsbG8gYW5kIHdlbGNvbWUgdG8gIiA8PCBsYW5nIDw8ICIhXG4iOwoKICAgIGZvciAoaW50IGkgPSAxOyBpIDw9IDU7IGkrKykgewogICAgICAgIC8vIFRJUCBQcmVzcyA8c2hvcnRjdXQgYWN0aW9uSWQ9IkRlYnVnIi8+IHRvIHN0YXJ0IGRlYnVnZ2luZyB5b3VyIGNvZGUuIFdlIGhhdmUgc2V0IG9uZSA8aWNvbiBzcmM9IkFsbEljb25zLkRlYnVnZ2VyLkRiX3NldF9icmVha3BvaW50Ii8+IGJyZWFrcG9pbnQgZm9yIHlvdSwgYnV0IHlvdSBjYW4gYWx3YXlzIGFkZCBtb3JlIGJ5IHByZXNzaW5nIDxzaG9ydGN1dCBhY3Rpb25JZD0iVG9nZ2xlTGluZUJyZWFrcG9pbnQiLz4uCiAgICAgICAgc3RkOjpjb3V0IDw8ICJpID0gIiA8PCBpIDw8IHN0ZDo6ZW5kbDsKICAgIH0KCiAgICByZXR1cm4gMDsKICAgIC8vIFRJUCBTZWUgQ0xpb24gaGVscCBhdCA8YSBocmVmPSJodHRwczovL3d3dy5qZXRicmFpbnMuY29tL2hlbHAvY2xpb24vIj5qZXRicmFpbnMuY29tL2hlbHAvY2xpb24vPC9hPi4gQWxzbywgeW91IGNhbiB0cnkgaW50ZXJhY3RpdmUgbGVzc29ucyBmb3IgQ0xpb24gYnkgc2VsZWN0aW5nICdIZWxwIHwgTGVhcm4gSURFIEZlYXR1cmVzJyBmcm9tIHRoZSBtYWluIG1lbnUu</text>
+      </register>
+      <register name="7" type="LINE_WISE">
+        <text encoding="base64">YXV0byBiYWxseihpbnQgYSkgIHsKICAgIGNvbnRyYWN0X2Fzc2VydChmYWxzZSk7Cn0K</text>
+      </register>
+      <register name="8" type="LINE_WISE">
+        <text encoding="base64">I2luY2x1ZGUgPHZ1bGthbi92dWxrYW5fY29yZS5oPgo=</text>
+      </register>
+      <register name=":" type="CHARACTER_WISE">
+        <text encoding="base64">dw==</text>
+      </register>
+    </registers>
+  </component>
+  <component name="VimSearchSettings">
+    <search>
+      <last-offset encoding="base64" />
+      <last-dir encoding="base64">MQ==</last-dir>
+      <show-last encoding="base64">ZmFsc2U=</show-last>
+    </search>
+  </component>
+  <component name="VimVariables">
+    <vim-variables />
+  </component>
+</application>
