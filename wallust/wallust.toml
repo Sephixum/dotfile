@@ -47,7 +47,10 @@ palette = "dark"
 ghostty = { template = 'ghostty.ini', target = '~/.config/ghostty/themes/theme-wallust' }
 fuzzel = { template = 'fuzzel.ini', target = '~/.config/fuzzel/fuzzel.ini' }
 colors_sh = { template = 'colors.sh', target = '~/.cache/wallust/colors.sh' }
-colors_kdl = { template = 'qutebrowser_colors.py', target = '~/.config/qutebrowser/wallust_colors.py' }
+qutebrowser = { template = 'qutebrowser_colors.py', target = '~/.config/qutebrowser/wallust_colors.py' }
+niri = { template = 'colors.kdl', target = '~/.config/niri/colors.kdl' }
 colors_css = { template = 'colors.css', target = '~/.config/waybar/colors.css' }
 mako = { template = 'mako_config.ini', target = '~/.config/mako/config' }
 swaylock = { template = 'swaylock', target = '~/.config/swaylock/config' }
+colors_lua = { template = 'colors.lua', target = '~/.config/wezterm/colors.lua' }
+alacritty_colors = { template = 'alacritty_colors.toml', target = '~/.config/alacritty/colors.toml' }

@@ -1,6 +1,5 @@
-/* Terminal-like Waybar – dynamic with Wallust colors */
-
-@import "colors.css";   /* adjust path if needed: e.g. "../../.cache/wallust/colors-waybar.css" */
+/* Exotic neon-pill style – dynamic with Wallust */
+@import "colors.css";
 
 * {
     border: none;
@@ -14,79 +13,176 @@
 }
 
 window#waybar {
-    background: @background;
-    color: @color2;          /* most common accent / green-ish in palettes */
-    transition: none;
-}
-
-/* Separator pipes – muted */
-#custom-sep {
-    color: @color8;
-    padding: 0 6px;
-    font-weight: bold;
-    min-width: 4px;
-}
-
-#custom-sep:hover {
-    background: none;
-}
-
-/* Workspaces */
-#workspaces button {
-    padding: 0 8px;
-    color: @color8;
     background: transparent;
+    color: @foreground;
+}
+
+/* ── Workspaces ── */
+#workspaces button {
+    padding: 2px 10px;
+    margin: 4px 3px;
+    border-radius: 5px;
+    background: alpha(@color8, 0.2);
+    color: @color8;
+    transition: all 0.25s ease;
 }
 
 #workspaces button.active,
 #workspaces button.focused {
-    color: @color2;
-    background: alpha(@color2, 0.15);   /* subtle highlight with transparency */
+    background: @color5;
+    color: @background;
+    font-weight: 700;
 }
 
-/* niri-windows module */
+#workspaces button:hover {
+    background: alpha(@color5, 0.35);
+    color: @foreground;
+}
+
+/* ── niri-windows ── */
+/* ── Container: window list ── */
 .cffi-niri-windows {
-    padding: 0 6px;
-    color: @color10;           /* usually brighter green/cyan variant */
-    font-weight: normal;
+    padding: 2px 6px;
+    margin: 4px 6px;
 }
 
-/* .cffi-niri-windows .focused       { color: @color2; font-weight: bold; } */
-/* .cffi-niri-windows .focused-floating { color: @color6; } */
-/* .cffi-niri-windows .unfocused      { color: @color8; } */
-/* .cffi-niri-windows .unfocused-floating { color: @color8; } */
+/* ── Focused window ── */
+.cffi-niri-windows > *.focused,
+.cffi-niri-windows > *.active {
+    background: @color5;
+    color: @background;
+    box-shadow: 0 0 8px alpha(@color5, 0.4);
+}
 
-/* Right-side modules padding */
+/* ── Floating window ── */
+.cffi-niri-windows > *.floating {
+    border: 1px solid @color3;
+    background: transparent;
+    color: @color3;
+}
+
+/* ── Hover effect ── */
+.cffi-niri-windows > *:hover {
+    background: alpha(@color5, 0.25);
+    color: @foreground;
+}
+
+/* ── Right-side modules ── */
 #pulseaudio,
 #network,
 #memory,
 #cpu,
 #battery,
-#tray,
-#clock {
-    padding: 0 7px 0 5px;
+#clock.time,   /* ✅ fixed */
+#clock.date {  /* ✅ fixed */
+    padding: 2px 14px;
+    margin: 4px 4px;
+    border-radius: 5px;
+    color: @background;
+    font-weight: 600;
 }
 
-#pulseaudio.muted { color: @color8; }
+/* Volume – blue */
+#pulseaudio {
+    background: @color4;
+}
+#pulseaudio.muted {
+    background: @color8;
+    color: @foreground;
+}
 
-/* Battery states */
-#battery.warning  { color: @color3; }                    /* yellow/orange */
-#battery.critical { color: @color1; background: alpha(@color1, 0.25); }  /* red with light bg tint */
+/* Network – orange/amber */
+#network {
+    background: @color3;
+}
+#network.disconnected,
+#network.disabled {
+    background: @color1;
+    color: @background;
+}
 
-/* Clock */
-.clock#time  { color: @color2; font-weight: 600; }       /* stronger accent, no mix */
-.clock#date  { color: @color8; }
+/* RAM – green */
+#memory {
+    background: @color2;
+}
 
-/* Network */
-#network.disconnected { color: @color1; }
-#network.disabled { color: @color1; }
+/* CPU – red */
+#cpu {
+    background: @foreground;
+}
 
-/* Tray */
-#tray > .passive { padding: 0 3px; }
-#tray > .active  { color: @color3; }
+/* Battery – magenta */
+#battery {
+    background: @color5;
+}
+#battery.warning {
+    background: @color3;
+    color: @background;
+}
+#battery.critical {
+    background: @color1;
+    color: @background;
+    font-weight: 700;
+}
 
-/* Very subtle hover */
-*:hover {
-    background: alpha(@color2, 0.12);
-    transition: background 0.15s;
+/* Clock time – cyan */
+#clock.time {
+    background: @color6;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* Clock date – bright black / grey */
+#clock.date {
+    background: @color8;
+    color: @background;    /* light text on dark pill */
+    font-size: 12px;
+}
+
+/* System tray */
+#tray {
+    background: transparent;
+    padding: 0 4px;
+}
+#tray > .passive {
+    color: @color7;
+}
+#tray > .active {
+    color: @color2;
+}
+
+#window {
+    padding: 2px 14px;
+    margin: 4px 4px;
+    border-radius: 5px;
+    background: @color7; /* or @color0 */
+    color: @background; /* or @foreground depending on contrast */
+    font-weight: 600;
+}
+
+/* MPRIS – media player – purple/magenta pill */
+#mpris {
+    padding: 2px 14px;
+    margin: 4px 4px;
+    border-radius: 5px;
+    background: alpha(@color5, 0.25);
+    color: @color5;
+    font-weight: 600;
+}
+
+#mpris.playing {
+    background: @color5;
+    color: @background;
+    box-shadow: 0 0 8px alpha(@color5, 0.4);
+}
+
+#mpris.paused {
+    background: alpha(@color5, 0.15);
+    color: @color5;
+    font-weight: 500;
+}
+
+#mpris.stopped {
+    background: transparent;
+    color: @color8;
 }

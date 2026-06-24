@@ -25,7 +25,8 @@ window-decoration     	 = none
 gtk-titlebar          	 = false
 confirm-close-surface 	 = false
 theme                    = theme-wallust
-background-opacity       = 0.95
+background-opacity       = 0.80
+background-opacity-cells=true
 background-blur          = true
 
 # Config syntax crash course
